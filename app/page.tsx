@@ -1,3 +1,4 @@
+
 "use client"
 
 import type React from "react"
@@ -763,7 +764,7 @@ export default function Portfolio() {
               </Card>
             </a>
             <a
-              href="https://www.codeforces.com/profile/sihare_123"
+              href="https://codeforces.com/profile/sihare_123"
               target="_blank"
               rel="noopener noreferrer"
               className="group"
@@ -786,7 +787,7 @@ export default function Portfolio() {
               </Card>
             </a>
             <a
-              href="https://leetcode.com/u/Sandeepkumar099/"
+              href="https://leetcode.com/u/hunter_099/"
               target="_blank"
               rel="noopener noreferrer"
               className="group"
